@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dates and Line Charts | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Dates and Line Charts</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>We can use line charts to visualize changes over time. Your client wants to see how his company’s sales have changed over time.</p>
+      <p>- <strong>Click Sales, Click Order Date</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574731368248-S7DRC8GCNHGEYO0JPC2L/18.png?format=original" alt="18.png" style="max-width: 100%; height: auto;"></p>
+      <p>So here we see a very simple line chart that tells us a good thing: that our sales decreased in 2016 but then increased the past 3 years!</p>
+      <p>*Notice here a few things: Let’s remember what we went over in the Data Source page, about how Tableau automatically assigns data types to each field. Tableau can read your original date data in various forms (Dec 1, 12/1, etc) and assigns them to a specific role as “date value”. Tableau also automatically assigns your date value to be a discrete dimension.</p>
+      <p>When you first click on your date, Tableau places your dates to the highest order available, which in this case is “Year”. These dates are treated as hierarchies. This means that Tableau orders them as Year, then Quarter, then Month, then Week, etc.</p>
+      <p>- <strong>Click the “Plus” icon next to YEAR(Order Date) etc.</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574732008738-AG6HNCSPRCREG72SZ12Z/image-asset.png?format=original" alt="Quarterly breakdown" style="max-width: 100%; height: auto;"></p>
+      <p>Tableau sections these off because they are discrete dimensions right now. Here you can see every quarter within every year. Let’s click the plus icon on Quarter(Order Date) now. Notice how your view is now split up into each month per quarter per year.</p>
+      <p>*Note that you may not see all months on the label. That’s just because of sizing, they’re still there.</p>
+      <p>If you like, you can also drop different details. For example, I don’t want my data split up by quarter, I just want to see months in each year, so I’m going to drag quarter off.</p>
+      <p>- <strong>Drag quarter off</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574737738963-5PB5XTETLLRPYE5CDGSC/22.png?format=original" alt="22.png" style="max-width: 100%; height: auto;"></p>
+      <p>Like I said, Tableau first treats your dates as discrete dimensions. Now this is where it can get a little tricky. You can convert your dates to be discrete <u>or</u> continuous.</p>
+      <p>What’s the difference between these two? The best way is to show you.</p>
+      <p><strong>- Drag Year(Order Date) off, leaving only Month(Order Date)</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574738361960-9WYTXIP4FFC8W8PXLKWW/24.png?format=original" alt="24.png" style="max-width: 100%; height: auto;"></p>
+      <p>See here: With our Month(Order Date), we have a blue pill which means it’s discrete.</p>
+      <p>Wait, but we’re only seeing 12 months in the view. What happened to our years? Let’s examine our discrete date here: When we have a discrete date it’s going to show us the date part, aggregated across the values. So this means that we are just seeing 12 months as “categories” across all years. E.g. the sum of all January values, the sum of all February values, etc.</p>
+      <p>Let’s “de-aggregate” our view by year.</p>
+      <p>- <strong>Drag Year(Order Date) to Color</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574738396170-YIKRVVNUYSNTQQI82QIL/23.png?format=original" alt="23.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here our discrete months, which had been aggregated over all the years, has now been broken up by year categories.</p>
+      <p>So again to re-iterate, discrete blue date pills mean that you will see just the date part.</p>
+      <p>Now let’s tackle continuous dates. These are bit easier to understand. If we right click our measure, we can click “month” in the second half. These dates on this menu are separated into two halves: the top is if you want discrete dates, and the bottom is if you want continuous dates.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574742574211-83R8TBCLT0CGXGQ0S51S/25.png?format=original" alt="25.png" style="max-width: 100%; height: auto;"></p>
+      <p><strong>- Right click Month(Order Date) and choose Month on the second half.</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574742663635-WZ71K3CTYKVQ0AFFTSJE/26.png?format=original" alt="26.png" style="max-width: 100%; height: auto;"></p>
+      <p>Notice that the Order Date pill changed from blue to green? This is because it changed from a discrete date to a continuous date.</p>
+      <p>Having continuous months here means that each year will be visible as a unbroken timeline, and our months will be continuously running between years.</p>
+      <p>If you want to add a little more detail and split up the years, you can add a discrete date to partition them</p>
+      <p>- <strong>Add Year(Order Date) before Month(Order Date)</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574742827114-QX2FDY9LN3SKYCOND5KA/27.png?format=original" alt="27.png" style="max-width: 100%; height: auto;"></p>
+      <p>Notice that this is the same view as having Year(Order Date) and Month(Order Date) as both discrete variables. This just goes to show the multitude of different ways you can create dates and timelines in Tableau.</p>
+      <p>Dates can be difficult in Tableau. Really, the main thing here is to practice with it. Once you get the difference between discrete and continuous dates, the rest will come easily.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
