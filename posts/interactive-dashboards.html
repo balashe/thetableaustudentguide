@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Dashboards | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Interactive Dashboards</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Now it’s time to put some of your visualizations together into an interactive dashboard. In this section I’ll walk you through the very basics of putting visualizations together and adding interactivity.</p>
+      <p>Note: There are a lot of best design principles that go into creating dashboards like color choices, fonts, layout, icons, and format. I’m not going to go over these, I’m just going to show you the very basics to start you on your way. I’m not going to go into detail about layout details or tiling. If you’d like to learn more about making beautiful and cohesive dashboards check the following blogs and tutorials as a start:</p>
+      <p><a href="https://www.thedataschool.co.uk/joe-beaven/layout-containers-how-to-get-your-item-hierarchy-under-control/">Layout Containers - Joe Beaven</a></p>
+      <p><a href="https://www.youtube.com/watch?index=14&amp;list=PLC_AGcFo98yVO8ksivCx5Vks5b8k6SvxK&amp;t=358s&amp;v=bq0jeF9bv20">Design Secrets for Non-Designers Session: Chantilly Jaggernauth</a> and <a href="https://www.designsecretsforanondesigner.com/">Blog</a></p>
+      <p><a href="https://www.tableaufit.com/category/tableau-dashboard-design/">Dashboard Design - Bridget Cogley</a></p>
+      <p>Let’s start!</p>
+      <p>Click the button next to the “New Worksheet” button (circled below). This is the “New Dashboard” Button</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1575345096941-PWZ8V8WT1W24P6QCVOUH/69.png?format=original" alt="69.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here we have our dashboard workspace. On the left you can adjust your dashboard size, you can drag in several sheets, and you can bring in layout containers (see the blog above), text boxes, images, extensions, and more.</p>
+      <p>First I’ll show you how to bring in sheets and add interactivity, and then I’ll give you a quick peek at layout containers. Again, I’d highly advise reading the blogs and sessions I linked above to get into detail of layout and design.</p>
+      <p>I’m going to adjust my width to 1500, and bring in my Line Chart, Symbol Map, and Customer Sales. When you drag each of these sheets in, you’ll notice that the area that you’re dragging it to will grey to highlight the location. Practice dragging and dropping your sheets in different locations to see how it changes.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1575347018099-R4Q7Y2XFMKW3UQO3O5DW/image-asset.png?format=original" alt="Dashboard layout" style="max-width: 100%; height: auto;"></p>
+      <p>Here I dropped my line chart at the top, my symbol map at the bottom left, and my customer sales at the bottom right. My filters are automatically brought in. I already changed the titles here, but you can double click the titles to change the words, fonts, sizing, or colors. If you want, you can also drop in a text box at the top to give our dashboard a title.</p>
+      <p>Here we have a nice dashboard showing us three views. What if we want to dig a little deeper? That’s where we can use Tableau’s filter features.</p>
+      <p>First let’s go to the profit filter and use the filter slider. Notice how it only impacts Customer Sales and Profit sheet? We can make it impact other sheets as well! Click the carat on the filter and click on “Apply to Worksheets”.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1575347332577-KCA8M4QWP0XFEYTKQGBO/71.png?format=original" alt="71.png" style="max-width: 100%; height: auto;"></p>
+      <p>Click on Selected Worksheets and select “Symbol Map” as well. Now if you use the filter you’ll notice that it also changes the symbol map!</p>
+      <p>There’s another way filters can be used in dashboards. You can have sheets filter each other. What do I mean by that? Try click around on a customer bar chart, or a bubble on the map. It doesn’t do anything yet.</p>
+      <p>If you click on a worksheet and click the little filter icon, it will now filter the other worksheets. Click on the map’s filter icon.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1575347642241-GZW8Z2WIQSUMQDQ536NX/73.png?format=original" alt="73.png" style="max-width: 100%; height: auto;"></p>
+      <p>Now if you click on any of the bubbles on the map, it will filter the customer sheet and the line chart!</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1575347790608-J68VZM69CWVZ5B27GUOM/74.png?format=original" alt="74.png" style="max-width: 100%; height: auto;"></p>
+      <p>So here you can see more detailed view of San Diego specifically. Looks like our top customers in San Diego are making us a big profit!</p>
+      <p>You can add KPI’s, more filters, better colors, descriptions, and more to your dashboard. The creativity and design is in your hands! Check out Chris Love’s <a href="http://everydaydashboards.com/">“Everyday Dashboards”</a> for inspiration.</p>
+      <p>If you want to learn about layout containers which give your dashboards a cleaner look, read <a href="https://www.thedataschool.co.uk/joe-beaven/layout-containers-how-to-get-your-item-hierarchy-under-control/">Joe Beaven’s blog post on them</a>.</p>
+      <p>Here’s an example of a Workout Wednesday I did for week 51 of the challenge, which was inspired by <a href="https://public.tableau.com/profile/pradeepkumar.g#!/vizhome/SampleSuperstore-SalesPerformance/viz_">Pradeep Kumar’s dashboard</a>. Here I don’t use any layout containers, but you can see that everything has a nice, clean layout.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1576719290892-Y6I5MAFHI01YJ3G8M42O/Annotation+2019-12-18+190044.jpg?format=original" alt="Annotation 2019-12-18 190044.jpg" style="max-width: 100%; height: auto;"></p>
+      <p>If you wish to have more flexibility with the placement of your sheets, you can set everything to “floating” and drag and drop your worksheets wherever you like.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
