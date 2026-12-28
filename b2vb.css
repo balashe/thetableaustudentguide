@@ -1,0 +1,92 @@
+/* Back 2 Viz Basics — Logo Accent Theme */
+:root {
+  --b2vb-purple: #522398;
+  --b2vb-lavender: #c9b8eb;
+  --b2vb-teal: #00b2b8;
+  --b2vb-gray: #d8dce2;
+}
+
+.b2vb-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 28px 0 12px;
+}
+
+.b2vb-hero img {
+  width: 140px;
+  height: auto;
+  display: block;
+}
+
+.b2vb-hero-text h1 {
+  font-family: var(--heading-font);
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--b2vb-purple);
+  margin: 0 0 6px;
+}
+
+.b2vb-hero-text p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.b2vb-page .section-heading {
+  color: var(--b2vb-purple);
+}
+
+.b2vb-page hr.hairline {
+  border-top: 2px solid var(--b2vb-gray);
+}
+
+.b2vb-page .pill-btn {
+  border-color: var(--b2vb-purple);
+  color: var(--b2vb-purple);
+}
+
+.b2vb-page .pill-btn:hover {
+  background: var(--b2vb-purple);
+  color: #ffffff;
+}
+
+.b2vb-page .b2vb-label {
+  border-color: var(--b2vb-lavender);
+  color: var(--b2vb-purple);
+}
+
+.b2vb-page .b2vb-label:hover {
+  border-color: var(--b2vb-teal);
+  color: var(--b2vb-teal);
+}
+
+#y2026:checked ~ div #lbl2026,
+#y2025:checked ~ div #lbl2025,
+#y2024:checked ~ div #lbl2024,
+#y2023:checked ~ div #lbl2023,
+#y2022:checked ~ div #lbl2022 {
+  background: var(--b2vb-purple);
+  border-color: var(--b2vb-purple);
+  color: #ffffff;
+}
+
+.b2vb-page thead tr {
+  border-bottom: 2px solid var(--b2vb-teal);
+}
+
+.b2vb-page tbody tr:hover {
+  background: #f9f7fd;
+}
+
+.b2vb-page td a {
+  color: var(--b2vb-purple);
+}
+
+.b2vb-page td a:hover {
+  color: var(--b2vb-teal);
+}
