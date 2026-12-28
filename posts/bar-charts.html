@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bar Charts | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Bar Charts</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Let’s build a bar chart, looking at Sales broken down by Category and Sub-Category.</p>
+      <p>- <strong>Click sales, Category, and Sub-category</strong></p>
+      <p>*Note that for the rest of the articles, I will not use Show Me. I believe it is important to become comfortable with manually building your views so you can practice learning how Tableau builds your views based off what is on the columns and rows shelf.</p>
+      <p>So here we have a simple bar chart. Let me walk through the different cool things you can do just using this bar chart.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574723631984-ITA4JE87JUMBVMO60WZQ/4.png?format=original" alt="4.png" style="max-width: 100%; height: auto;"></p>
+      <p>Our bar chart looks pretty good here, but some of these titles are getting cut off. Let’s say I want to swap this around so that I’m looking at it horizontally. We can click this handy swap button that Tableau gives us.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574723953652-7GKWGU9FZE6J37HPFFUB/5.png?format=original" alt="5.png" style="max-width: 100%; height: auto;"></p>
+      <p>Now we see a much neater bar chart. Tableau is also very “manual” friendly. You can shift the spacing around within the view by hovering near the edges (right below the Sales axis) and clicking to drag it to be taller or shorter.</p>
+      <p>There’s also something else that we can do to make this more user friendly. Remember, that as developers, one of our jobs is to make sure that our client doesn’t have to spend much time looking for the answer to their questions.</p>
+      <p>Let’s use a sort. Tableau has very easy sort features: buttons at the top!</p>
+      <p>- <strong>Click descending sort</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574724550686-E484U826WDWK2ACJ7B0F/6.png?format=original" alt="6.png" style="max-width: 100%; height: auto;"></p>
+      <p>With our bar chart sorted like this, we can easily see the top performing and bottom performing sub categories within each category.</p>
+      <p>Now I want a pop of color to really emphasize the different categories. Let’s use our color mark for the first time:</p>
+      <p>- <strong>Drag Category to color card</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574724753909-KFH44UEYKRTMRH4TBZB8/7.png?format=original" alt="7.png" style="max-width: 100%; height: auto;"></p>
+      <p>We can also click the color card and click “edit colors” and change the colors around. Tableau gives us extensive color options.</p>
+      <p>There’s also another way that color can be used to provide more insights. Let’s take Category off Color for right now by clicking and dragging Category off and dropping it back into the Dimensions pane.</p>
+      <p>So here we have our Sales, but now the Client also wants to see their profits as well.</p>
+      <p>Now you can double click Profit (or drag it next to Sales on the Columns shelf), and it will create a side by side bar chart.</p>
+      <p>- <strong>Click Profit</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574724942230-Q2KLH6YVHMR7TCCY99SI/8.png?format=original" alt="8.png" style="max-width: 100%; height: auto;"></p>
+      <p>This is perfectly fine, and a good example on how to build multiple bar charts in the same view, but remember what we said about wanting to cut down on the time that the client has to go back and forth between the two graphs to try to compare sales and profits. This is where Color can come in.</p>
+      <p>Let’s drag the Profit off the columns shelf and onto the color card.</p>
+      <p>- <strong>Drag Profit to Color card</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574725046268-XWFD28MOLOYKYNF6LYT2/9.png?format=original" alt="9.png" style="max-width: 100%; height: auto;"></p>
+      <p>Look at that. Now we can really see what category of our sales where we have made negative profit!</p>
+      <p>Question: I’m your client and I ask you what is costing us money right now? Where are we losing money? What do you say?</p>
+      <p>We can clearly see that tables, while it has made decent sales, has lost us the most money.</p>
+      <p>If you click the Color card and Edit Colors you can format what type of colors we want. I’m going to stick with orange-blue because that’s color-blind friendly.</p>
+      <p>I want to point something out that if you learn now, it will save you a lot of time. Notice how our Color choices here are based off of ranges of colors. This is because we are using a continuous measure (green pill). So for our continuous range, we will have a continuous range of color. Now drag the Profit off the color card and put Category back on. Do you notice how our color format has changed when we go to Edit Colors? Now we can physically choose which color we want for each section. That is because we are now using a discrete dimension (blue pill), so we have to assign the color to each dimension.</p>
+      <p>*Just a note: when you go to edit discrete colors, you’ll have to click on the item you want to change first on the left, and then select the color on the right. It took me a bit to figure that out.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574725587727-2L26CVC5VZ1F648IEH2U/10.png?format=original" alt="Profit on Color" style="max-width: 100%; height: auto;"><br><strong>Profit on Color</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574725608897-V8WZAFL09QE25VBD4E22/11.png?format=original" alt="Category on Color" style="max-width: 100%; height: auto;"><br><strong>Category on Color</strong></p>
+      <p>Discrete and continuous can be confusing concepts, but the more you practice, the more you’ll become comfortable with it.</p>
+      <p>Here’s a quick breakdown of discrete vs. continuous:</p>
+      <p>Green/Continuous means that the values are continuous. When I was born, I weighed 7 pounds and when I was 10 years old I weighed 70 pounds. During that time period, I hit 62.344 and 62.345 and 62.45 etc. It’s a continuous range.</p>
+      <p>Blue/Discrete means that the values are finite. I can have 5 children, but I cannot have 3.5 children.</p>
+      <p>Here’s a good link to an <a href="https://help.tableau.com/current/pro/desktop/en-us/datafields_typesandroles.htm">understandable breakdown of discrete vs. continuous</a>.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
