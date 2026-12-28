@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measures and Dimensions | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Measures and Dimensions</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Before we build anything in Tableau, it is very important to understand Measures and Dimensions, and how they work, because this is integral to building anything in Tableau.</p>
+      <p>The Data Pane divides your fields into measures and dimensions. Your visualizations are built off of combinations of measures and dimensions.</p>
+      <p><em>Measures</em> are quantitative, numeric variables. We use measures in our visualizations to decide what values we want to see. So the measures here: Profit, Quantity, Sales, these are all our measures that we can work with.</p>
+      <p><em>Dimensions</em> are categorical, descriptive variables. So you see here we have structured dimensions like manufacturer, category, product name etc.</p>
+      <p>Let’s add a measure to the view. I want to examine sales so we’re going to:</p>
+      <p>- <strong>double click Sales.</strong></p>
+      <p>We could double click or we can manually drag to where we want, but I like double clicking because Tableau generally chooses the right area to put it in.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574722694986-P1YJEH3NPHXW1DGIBOR2/1.png?format=original" alt="1.png" style="max-width: 100%; height: auto;"></p>
+      <p>So here we can see that Tableau automatically “aggregates” measures. The default aggregation is Sum. So right now, we’re only seeing the total sum of sales over everything. This isn’t exactly useful to us, so this is where dimensions come in.</p>
+      <p>Dimensions help “de-aggregate” or split our measures down into sections. They determine the level of detail that measures are split into. Above, total Sum(Sales) is aggregated to the highest “overall” level. Let’s break down our Sum(Sales) measure.</p>
+      <p>- <strong>double click Category</strong> (underneath the Dimensions pane)</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574723194956-V8E3X3ZF96MWWOAF0VDP/2.png?format=original" alt="2.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here Tableau split up the total sum of sales into sales by category. And now our measure is aggregated to the level of category detail.</p>
+      <p>Notice that not all numeric values should be measures. For example, customer ID is purely numeric, but isn’t a measure that can be summed/broken out. It’s actually a dimension. So be careful when working with measures/dimensions.</p>
+      <p>- <strong>double click Sub-Category</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574723111914-2T52SZCP3BPT4B9NYOZG/3.png?format=original" alt="3.png" style="max-width: 100%; height: auto;"></p>
+      <p>We can break it even further into sub-sections.</p>
+      <p>We should get into the practice of naming our sheets. Let’s name this “Measures vs. Dimensions”.</p>
+      <p>- <strong>Right click the “Sheet 1” tab and click Rename</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574723273684-LUEVGD7G6AJVYAB8JQ53/Screenshot+%28130%29.png?format=original" alt="Screenshot (130).png" style="max-width: 100%; height: auto;"></p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
