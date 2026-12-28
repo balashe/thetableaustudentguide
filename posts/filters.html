@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filters | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Filters</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Let’s introduce another integral part of the fun stuff that Tableau can do: filters!</p>
+      <p>Tableau has a pretty easy filtering system, and it even allows the filters to be placed within the view so the client themselves can click what they want to see. Let’s go back to our bar chart and filter it by Segment.</p>
+      <p>- <strong>Right click Segment and “Show Filter”</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574728841606-ZUVOSKX4U4T71HK1EFHR/14.png?format=original" alt="14.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here we now have the option to click what Segments we want to see, and don’t want to see.</p>
+      <p>We can also edit the type of filter we want, using the dropdown menu on the filter.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574728990633-7CZRVH2JZAS49774GDCA/15.png?format=original" alt="15.png" style="max-width: 100%; height: auto;"></p>
+      <p>We can also use filters for measures. Let’s say you’re making this dashboard about profits, but you don’t know what your client thinks is a good “profit threshold”. You can add profit to the filter, and it will allow them to choose a slider to manually see what is costing or making them money.</p>
+      <p><strong>- Right click Profit and choose “Show Filter”</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574729181885-BSAKCZ2HB8KZYMN0IF4U/16.png?format=original" alt="16.png" style="max-width: 100%; height: auto;"></p>
+      <p>It’s important to notice here that since both Segment and Profit are being filtered, they filter on each other. If you filter Segment to just see Consumer, then your profit filter will only correspond to the profits in the Consumer segment, and vice versa.</p>
+      <p>Now here with the superstore dataset, we don’t have many sub-categories that it’s very necessary to filter, but you may run into a data set that is huge. Let’s examine a case where using a filter can clearly be a good policy.</p>
+      <p>Let’s build a bar chart that shows us the sum of sales per customer, along with seeing profit on color.</p>
+      <p><strong>- Place sales on Columns, Customer Name on Rows, and Profit on the Color mark. Sort Descending.</strong></p>
+      <p>Notice how many customer names we have. We have to scroll a lot, and we can’t grab quick insights. If we wanted to see all the customers that are losing profit, we would have to scroll and count it manually. Here is where the filter will come in handy!</p>
+      <p><strong>- Right click Profit and “Show Filter”</strong></p>
+      <p><strong>- Drag the Profit filter slider to be between -$6,626 and $0.</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574729808490-QABUPBJWKX04SMHC0FYS/17.png?format=original" alt="17.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here we can quickly and easily choose the range of profit that we want to see.</p>
+      <p>For a great exercise in filtering, check out <a href="https://twitter.com/MarkBradbourne">Mark Bradbourne</a>’s “Escape Room” viz <a href="https://public.tableau.com/profile/mark.bradbourne#!/vizhome/EscapeRoom/CanYouEscape">here</a>.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
