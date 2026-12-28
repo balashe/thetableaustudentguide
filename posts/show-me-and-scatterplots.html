@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Show Me and Scatterplots | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Show Me and Scatterplots</h1>
+    <hr class="hairline">
+
+    <article>
+      <h2>Show Me</h2>
+      <p>“Show Me” is a handy tool that Tableau provides to quickly change the type of charts you have.</p>
+      <p>In this website we’re going to walk you through a couple of visualizations: scatter plots, bar charts, line charts, highlight tables, and maps.</p>
+      <p>Before we build, let’s examine what each of these charts can be used for:</p>
+      <p><em>Scatter plots:</em> used to find the relationship between two measures like feet size and height.</p>
+      <p><em>Bar charts:</em> the magnus opus of charts. They’re boring but they get the work done. Bar charts are used for comparison. We use single measures to compare across dimensions.</p>
+      <p><em>Line charts:</em> these are used to see how a measure changes over time.</p>
+      <p><em>Highlight tables:</em> these are crosstabs, which are used to give you a table of your data, but highlight tables use colors to give you more insight into things like highs and lows of your measures values.</p>
+      <p><em>Maps:</em> We use maps to identify geographical trends.</p>
+      <p>In this website, I’ll be moving through the different chart types, and simple details that you can add to it. This way you can get a grasp of how Tableau works with measures and dimensions. Again, really learning the relationship with how Tableau uses measures and dimensions is crucial. If you get it down in the beginning, you’ll be able to learn everything more quickly.</p>
+      <p>Let’s take a closer look at “Show Me”. If you hover over your desired chart type, you’ll see that you are shown what is needed to build the chart. Hover over scatterplot, and we see that we need at least two measures to build this.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574726107878-SR9AX9ZT6OXH2IQI8JBW/Screenshot+%28131%29_LI.jpg?format=original" alt="Screenshot (131)_LI.jpg" style="max-width: 100%; height: auto;"></p>
+
+      <h2>Scatter Plot</h2>
+      <p>Let’s multi-select our two variables. On a PC hold Ctrl and on Mac hold Command as you click each of your variables. When you select your variables, you’ll notice that some of the charts on Show Me un-grey and scatterplot is highlighted with an orange box, meaning that Tableau thinks that a scatterplot would best for these two variables.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574726280878-4D8J7LG01X5RUN26PX5J/12.png?format=original" alt="12.png" style="max-width: 100%; height: auto;"></p>
+      <p>- <strong>Click on the scatterplot icon in Show Me.</strong></p>
+      <p>Here we can see that the sum of our sales is plotted against average discount.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574727196730-YN1M91U9V4RTC5RV3XVR/Screenshot+%28133%29.png?format=original" alt="Screenshot (133).png" style="max-width: 100%; height: auto;"></p>
+      <p>See how Tableau automatically aggregates our values into a singular point? We can see that we are only seeing the sum of <u>all sales</u> against the average total discount across <u>all</u> data points in our source.</p>
+      <p>What do we do if we want to split these measures up to a lower level of detail?</p>
+      <p>We’ll want to use a dimension. Let’s use Customer Name. So if we want to de-aggregate the data based off of Customer Name how do we do this? We already have two measures in our view. This is where we’ll use our marks card!</p>
+      <p>- <strong>Drag Customer Name to the detail mark.</strong></p>
+      <p>The detail mark is where you place your dimension in order to split up your measures to that level of detail of Customer Name.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574728242793-SXHQJOYR4AZE7617WQXT/13.png?format=original" alt="13.png" style="max-width: 100%; height: auto;"></p>
+      <p>It should be noticed here that Tableau is smart and chooses the best aggregation that it assigns to the measures. See that Sales is aggregated with Sum, but Discount has Average? That’s because if we right click “Discount”, go to “Measure”, and choose “Sum” it’ll show us the total sum of the discounts. Try it. Those are high percentages and doesn’t help us. Average is a way better aggregation to use. You can do the same with Sales if you wish. These are the types of things that would come up if you’re working with a client who wants to see specific answers to questions.</p>
+      <p>Try building your own scatter plot using some different variables. You can practice playing around with placing different dimensions or measures on the color mark.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
