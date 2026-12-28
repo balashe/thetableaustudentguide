@@ -1,0 +1,61 @@
+country,region,year,arrivals_millions,receipts_usd_billion
+Austria,Europe,2022,26.2,17.6
+Austria,Europe,2023,30.9,22.6
+Austria,Europe,2024,32.2,23.5
+Canada,Americas,2022,12.8,29.3
+Canada,Americas,2023,18.3,45.4
+Canada,Americas,2024,20.0,49.9
+China,Asia Pacific,2022,,
+China,Asia Pacific,2023,35.5,
+China,Asia Pacific,2024,64.9,40.0
+France,Europe,2022,93.2,59.7
+France,Europe,2023,100.0,71.2
+France,Europe,2024,102.0,77.1
+Germany,Europe,2022,28.5,35.7
+Germany,Europe,2023,34.8,42.0
+Germany,Europe,2024,37.5,46.0
+Greece,Europe,2022,27.8,17.7
+Greece,Europe,2023,32.7,20.6
+Greece,Europe,2024,36.0,21.7
+Hong Kong SAR,Asia Pacific,2022,0.6,
+Hong Kong SAR,Asia Pacific,2023,34.0,
+Hong Kong SAR,Asia Pacific,2024,45.0,38.9
+Italy,Europe,2022,49.8,44.3
+Italy,Europe,2023,57.2,55.9
+Italy,Europe,2024,57.8,58.7
+Japan,Asia Pacific,2022,3.8,5.7
+Japan,Asia Pacific,2023,25.1,38.6
+Japan,Asia Pacific,2024,36.9,54.7
+Macau SAR,Asia Pacific,2022,5.7,
+Macau SAR,Asia Pacific,2023,28.2,
+Macau SAR,Asia Pacific,2024,34.9,
+Malaysia,Asia Pacific,2022,10.1,5.0
+Malaysia,Asia Pacific,2023,20.1,13.2
+Malaysia,Asia Pacific,2024,25.0,18.4
+Mexico,Americas,2022,38.3,28.0
+Mexico,Americas,2023,42.2,31.0
+Mexico,Americas,2024,45.0,32.9
+Netherlands,Europe,2022,16.1,16.2
+Netherlands,Europe,2023,20.3,20.7
+Netherlands,Europe,2024,21.2,22.4
+Portugal,Europe,2022,22.2,21.3
+Portugal,Europe,2023,26.5,27.6
+Portugal,Europe,2024,29.0,30.0
+Saudi Arabia,Middle East,2022,16.6,23.5
+Saudi Arabia,Middle East,2023,27.0,35.6
+Saudi Arabia,Middle East,2024,29.7,41.9
+Spain,Europe,2022,71.7,73.0
+Spain,Europe,2023,85.2,92.0
+Spain,Europe,2024,93.8,106.5
+Thailand,Asia Pacific,2022,11.2,14.6
+Thailand,Asia Pacific,2023,28.2,33.4
+Thailand,Asia Pacific,2024,35.5,50.0
+Turkey,Europe,2022,50.5,46.3
+Turkey,Europe,2023,55.2,50.1
+Turkey,Europe,2024,60.6,56.3
+United Kingdom,Europe,2022,30.7,56.8
+United Kingdom,Europe,2023,37.2,73.4
+United Kingdom,Europe,2024,41.8,84.5
+United States,Americas,2022,50.9,135.0
+United States,Americas,2023,66.5,189.1
+United States,Americas,2024,72.4,215.0
