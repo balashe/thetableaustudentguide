@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maps | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Maps</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Here, I’ll walk you through what is a lot of people’s favorite part about Tableau: their maps! We can use maps to see if there’s any trends or geographic patterns. We’ll go over 3 types of maps: symbol maps, filled maps, and density maps.</p>
+      <p>Great thing about mapping in Tableau: it can take you less than 3 seconds to create a map if everything goes right.</p>
+      <p>Tableau has automatic geocoding, which means that if you have a field that contains country names, or zip codes, or even airport locations and you set your field to be a geographic data type, Tableau can automatically geocode it.</p>
+      <p>Let’s scroll down to Location on our dimensions</p>
+      <p>- <strong>Click Country</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574817885779-FMN77D59JHXMDCGCMQ5R/image-asset.png?format=original" alt="Country map" style="max-width: 100%; height: auto;"></p>
+      <p>Tableau only shows what’s in your data, so here we can see that we’re only looking at the U.S. Superstore data.</p>
+      <p>- <strong>Click State</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574817953692-XW3ACXARLCXXXCC4VV38/33.png?format=original" alt="33.png" style="max-width: 100%; height: auto;"></p>
+      <p>Now we can add more detail and see a drop for every state.</p>
+      <p>Let’s first build a filled map. For filled maps, we can only use country or state, not cities, because cities can’t fill up the map. All you have to do is add whatever measure you want to see to the color card</p>
+      <p>- <strong>Add Sum(Sales) to color card</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574818189631-EH8AZ2W64FF8JJZBNTJ8/34.png?format=original" alt="34.png" style="max-width: 100%; height: auto;"></p>
+      <p>If you want to see text on the states, click on Label, and click Show Mark Labels. In filled maps, we can quickly and easily see the states that have the most sales by the darker color hues.</p>
+      <p>Now let’s build a symbol map.</p>
+      <p>- <strong>Click City</strong></p>
+      <p>I want to dive further into detail and show each city that’s in our data, and let’s see the sum of sales per city</p>
+      <p>- <strong>Click Sum(Sales)</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574819843281-HEJN1VCUNJYC50YZK2JU/image-asset.png?format=original" alt="Symbol map" style="max-width: 100%; height: auto;"></p>
+      <p>Tableau automatically places our sales on the size card. Now we can see that we’ve easily built a symbol map that shows us by size where are largest sales are across the country. We can also adjust the size by clicking on Size and add a border to make it easier to see by clicking on Color and clicking on Border.</p>
+      <p>We can also add another layer of detail by once again introducing profit to our map.</p>
+      <p>- <strong>Drag Profit to Color</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574820108701-LADEL3OV18HJ3LFLEXDU/36.png?format=original" alt="36.png" style="max-width: 100%; height: auto;"></p>
+      <p>Now this gives us way more insight: there are some cities with large sales but loss of profit!</p>
+      <p>We can also play with tooltips a bit to give us even more insight: Let’s see if discount has anything to say about this.</p>
+      <p>- <strong>Drag Discount to Tooltip</strong></p>
+      <p>Now that we’ve dragged Discount to Tooltip, we can hover over the marks with profit loss and see what amounts of discounts are given to these cities.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574820842613-WHG61T2FI1U5LC9LT8W4/Screenshot+%28134%29.png?format=original" alt="Screenshot (134).png" style="max-width: 100%; height: auto;"></p>
+      <p>Now let’s make our last map, a density map. Sometimes we want to build a density map for when a lot of dots are overlapping on the map and we want to see quickly where a lot of data points are clustered.</p>
+      <p>- <strong>Click City</strong></p>
+      <p>- <strong>Change Marks to Density</strong></p>
+      <p>And there you go, you can easily see where your customers are concentrated.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574821207586-DFQL2X7BPMVY02DY3HMC/image-asset.png?format=original" alt="Density map" style="max-width: 100%; height: auto;"></p>
+      <p>If you want to change the look of your map, you can go to Map and Map Layers at the top of your screen and play around with it.</p>
+      <p>Want to see one more cool trick? This tip is called “viz in tooltip” and it’s exactly how it sounds… You can put a snapshot of another visualization on the hovers!</p>
+      <p>What you need to do is create a new sheet building what you want to show in the tooltip. Let’s go to our symbol map and look at it. If you were the client and you wanted to get just a little more detail on this map what would you want to see when you hover over a city? Maybe you’d want to see something like the customers that are costing you money in each city. We’ve already made that viz when we made the Customer Sales worksheet and set the profit slider filter to only see negative profits. Let’s place it in our tooltip.</p>
+      <p>- <strong>On your Symbol Map, click on Tooltip. Go to Insert, Sheets, Select your sheet.</strong></p>
+      <p>- <strong>Select “Customer Sales”</strong></p>
+      <p>And voila! Now when you hover over a city you can see the customers with the biggest sales but negative profits.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574821598863-JI1XMNBV0UCOEFP4JDA3/Screenshot+%28135%29.png?format=original" alt="Screenshot (135).png" style="max-width: 100%; height: auto;"></p>
+      <p>And lastly, your final tip: If you ever are a bit confused as to what is going on in your worksheet, you can:</p>
+      <p>- <strong>Click Worksheet, Describe Sheet</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574821724818-XVSX7GY6AAPLYDKNE7I7/image-asset.png?format=original" alt="Describe Sheet" style="max-width: 100%; height: auto;"></p>
+      <p>And it will give you some description of what exactly is going on!</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
