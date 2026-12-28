@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Data Source Page and WorkSpace | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="getting-started.html">Getting Started</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">The Data Source Page and WorkSpace</h1>
+    <hr class="hairline">
+
+    <article>
+      <p style="text-align: center;"><em>Data Source Page</em></p>
+      <p>After you load your data set into Tableau from the start page, the Data Source page will automatically open. The Data Source page is where you can view your data that you’ve loaded, make joins and unions, change data types of your fields, and more.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1572017128543-XHS83425Q4Q51S3G7MTZ/Screenshot+%2859%29.png?format=original" alt="Screenshot (59).png" style="max-width: 100%; height: auto;"></p>
+      <p><strong>Flag 1 -</strong> This shows you the data file you loaded. Here you can rename your data source or edit your connection to the source.</p>
+      <p><strong>Flag 2 -</strong> The Data Interpreter is a built-in data cleaner that Tableau provides. If you choose to use it, it can identify potential areas to clean and will re-format them and provide a log of the changes they made.</p>
+      <p><strong>Flag 3 -</strong> This area shows the “sheets/tabs” that are in your data source. For example, because we are using an Excel file here, the original data source has multiple sheets.</p>
+      <p><strong>Flag 4 -</strong> If you want to use multiple sheets, you can drag them into the main space here to make a join or union connection.</p>
+      <p><strong>Flag 5 -</strong> Here you can choose the data connection you want your workbook to have. In the simplest terms, live connections have real-time updates when you’re connected to the database. A data extract is “extracted” from the database to provide a little snapshot of the data which can be refreshed at will. An extract is faster when you’re building bigger and more complicated visualizations. For a student’s sake, since you may be mostly using a file data source the connection doesn’t matter as much until you go to publish it to Tableau Public. (See section on Tableau Public).</p>
+      <p><strong>Flag 6 -</strong> Here is where you can view your data. It is important to know that Tableau needs the data to be in a tabular format, with clean headers. Tableau will analyze your data and automatically assign data types to them, denoted by little symbols. For example, “Abc” refers to string values, “#” refers to numerical measures, and the little globe icon refers to a geographic role. You can click on these icons and change the data type if you notice that Tableau incorrectly assigned a type your field. It is also very important to note that Tableau does not change you original data source! Any changes that you make to your data within tableau, like changing a header name, or a data type, will not change the data in your original source.</p>
+
+      <p style="text-align: center; margin-top: 32px;"><em>The Tableau Workspace</em></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1572017723576-N9KJCYQ7PGVW07PWQ2WM/Screenshot+%2856%29ll.png?format=original" alt="Screenshot (56)ll.png" style="max-width: 100%; height: auto;"></p>
+      <p>Above is a blank Tableau sheet. When you load in your data source, Tableau will also automatically provide you with your first sheet.</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1572017758789-EG8P5KJSQWQOFH5ZAZFQ/Screenshot+%2861%29.png?format=original" alt="Screenshot (61).png" style="max-width: 100%; height: auto;"></p>
+      <p>Let’s break down the workspace and examine top bar first.</p>
+      <p><strong>Flag 1 -</strong> This little Tableau icon will bring you back to the start page.</p>
+      <p><strong>Flag 2 -</strong> The holy grail of Tableau and probably the most used part of Tableau. These are unlimited undo and redo buttons!</p>
+      <p><strong>Flag 3 -</strong> These icons here are the flip and sort buttons. The flip button will switch your columns and rows back and forth. The sort buttons will quickly sort your view (like a bar chart) in ascending or descending order.</p>
+      <p><strong>Flag 4 -</strong> This will fit your charts to either standard size, fit width, fit height, or fit entire view.</p>
+      <p><strong>Flag 5 -</strong> Show Me is a handy tool for beginners to help you build quick charts and graphs. The “Building Basic Views” section dives deeper into Show Me.</p>
+      <p>Now let’s examine the main section:</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1572021219348-7KX19PGFYX5208CGUZUF/Screenshot+%2870%29.png?format=original" alt="Screenshot (70).png" style="max-width: 100%; height: auto;"></p>
+      <p><strong>Flag 6 -</strong> In this section we have our data tab, where we can find all our measures, our analytics tab, where we can supplement our views with reference bands, forecasts, trend lines, and more. We can also see our data source connection. If you decide to connect to multiple data sources within one workbook, you’ll be able to choose which data source you want to draw from there.</p>
+      <p><strong>Flag 7 -</strong> This is a very handy little button that shows you a quick look into your data table. Instead of switching back and forth from your workspace to the Data Source page to look at your data, you can just click that button to quickly see your data.</p>
+      <p><strong>Flag 8 -</strong> The Dimensions tab is where you can find all your categorical fields. (More on this in the “Dimensions and Measures” post.)</p>
+      <p><strong>Flag 9 -</strong> The Measures tab is where you can find all your numerical measures. (More on this in the “Dimensions and Measures” post.)</p>
+      <p><strong>Flag 10 -</strong> You can click these little tabs to open a new Sheet, Dashboard, or Story.</p>
+      <p><strong>Flag 11 -</strong> The Filters card is where you can drag various fields to filter your view.</p>
+      <p><strong>Flag 12 -</strong> This bar in the marks card is a drop down menu of different chart and graph types you can use, like bar, area, gantt, pie chart and more.</p>
+      <p><strong>Flag 13 -</strong> These cards in the marks card is used if you want to add color, sizes, text, tooltips, or more to your visualizations.</p>
+      <p><strong>Flag 14 -</strong> The Columns and Rows section is how you build your views. You can drag various fields to this area to make your visualizations.</p>
+      <p><strong>Flag 15 -</strong> This is where your visualizations will appear. You can also drop fields there to let Tableau automatically choose how to visualize it.</p>
+      <p><em>Written by: Maria Brock</em></p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="getting-started.html" class="pill-btn">&larr; Back to Getting Started</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
