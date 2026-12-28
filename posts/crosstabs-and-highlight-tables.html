@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crosstabs and Highlight Tables | The Tableau Student Guide</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">The Tableau Student Guide</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../vizbasics.html">Back 2 Viz Basics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width: 780px;">
+    <p class="card-date" style="text-align: center; margin-top: 20px;">October 23, 2019 &middot; <a href="building-basic-visualizations.html">Building Basic Visualizations</a></p>
+    <h1 class="page-title" style="margin-top: 8px;">Crosstabs and Highlight Tables</h1>
+    <hr class="hairline">
+
+    <article>
+      <p>Let’s tackle crosstabs and highlight tables now.</p>
+      <p>Let’s say your client wants to see just the text info of your bar chart. Here’s a quick shortcut:</p>
+      <p>- <strong>Right click the bar chart worksheet tab</strong></p>
+      <p>- <strong>Duplicate as Crosstab</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574815842447-75VNNCJAMZ04G18HTH38/28.png?format=original" alt="28.png" style="max-width: 100%; height: auto;"></p>
+      <p>This is the view you should see:</p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574815998607-SDFYHVS3PBX5KEWD3UNC/29.png?format=original" alt="29.png" style="max-width: 100%; height: auto;"></p>
+      <p>And there you go. But that’s if something’s already built that you can convert to. What if your client gives you a specific list of what they want?</p>
+      <p>Let’s say that they want to see how each sub-category’s profits have performed in every month in a text table.</p>
+      <p>- <strong>Drag Sub-Category to Rows, Discrete Month(Order Date) to Columns, and Sum(Profit) to Text.</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574816955585-EKJBC9XS9Y6VZJGYF46L/30.png?format=original" alt="30.png" style="max-width: 100%; height: auto;"></p>
+      <p>The text table here is good if we want to see all our data, but it’s very difficult to quickly see trends or insights. The cool thing with crosstabs is that we can do the same thing that we do on our charts with color. We can make a highlight tableau that really emphasizes our performance. This is helpful because our goal when we present data to the client is to help draw their eyes to what is important, especially when you have a large, boring text table.</p>
+      <p>- <strong>Drag SUM(Profit) to Color.</strong></p>
+      <p>- <strong>Change the Marks from Automatic Text to Square</strong></p>
+      <p><img src="https://images.squarespace-cdn.com/content/v1/5dae73e9629f887c6158e2f8/1574817384248-1AVE1O98FFTELFM25NPC/31.png?format=original" alt="31.png" style="max-width: 100%; height: auto;"></p>
+      <p>Here we can easily see where we lost profit and where we gained a lot of profit.</p>
+      <p>The cool thing about Tableau is that, if you notice the color legend, it automatically separated the diverging colors to be at $0, so we can clearly see the profits in blue and losses in orange.</p>
+    </article>
+
+    <hr class="hairline">
+    <p style="text-align: center;"><a href="building-basic-visualizations.html" class="pill-btn">&larr; Back to Building Basic Visualizations</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      The Tableau Student Guide &middot; Back 2 Viz Basics (#B2VB)
+    </div>
+  </footer>
+</body>
+</html>
