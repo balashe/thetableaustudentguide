@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Back 2 Viz Basics | The Tableau Student Guide</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fff;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    nav {
+      margin-bottom: 40px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #222;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      margin-top: 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: inherit;
+    }
+    thead tr {
+      border-bottom: 2px solid #ccc;
+    }
+    tbody tr {
+      border-bottom: 1px solid #eee;
+    }
+    th, td {
+      padding: 12px 24px;
+      text-align: left;
+    }
+    a {
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="vizbasics.html">Back 2 Viz Basics</a>
+      <a href="previous-challenges.html">Previous Challenges</a>
+    </nav>
+
+    <h1>Back 2 Viz Basics (2026)</h1>
+    <p>Every other Monday, we release a new challenge and dataset. Download the file directly from the table below, build your viz, and share it with #B2VB.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Week Number</th>
+            <th>Release Date</th>
+            <th>Topic</th>
+            <th>Data</th>
+            <th>Collaboration / Recognition</th>
+            <th>Dataset</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Week 1</td>
+            <td>January 12</td>
+            <td>Build a Bar Chart</td>
+            <td><a href="https://www.weforum.org/publications/youth-pulse-2026/">WEF Youth Insights Report</a></td>
+            <td></td>
+            <td>
+              <a href="data/WEF+Youth+Insight+Report.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 2</td>
+            <td>January 26</td>
+            <td>Build a Line Chart</td>
+            <td><a href="https://sherwood.news/markets/looking-back-at-2025-in-charts/">COVID-19 Impact on Airlines</a></td>
+            <td></td>
+            <td>
+              <a href="data/US+Airlines+Profit+per+Passenger+2015-2024.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 3</td>
+            <td>February 9</td>
+            <td>Build a Dot Plot</td>
+            <td><a href="https://worldpopulationreview.com/country-rankings/pet-ownership-statistics-by-country">Pet Populations</a></td>
+            <td></td>
+            <td>
+              <a href="data/pet-ownership-statistics-by-country-2026.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 4</td>
+            <td>February 23</td>
+            <td>Use a Shape</td>
+            <td><a href="https://www.olympics.com/en/milano-cortina-2026/medals">2026 Winter Olympics</a></td>
+            <td></td>
+            <td>
+              <a href="data/Winter_Olympics_2026_Medal_Table.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 5</td>
+            <td>March 9</td>
+            <td>Build a Text Table</td>
+            <td><a href="https://www.reddit.com/r/Crunchyroll/comments/1np0uqs/september_2025_top_10_best_and_worst_anime_ranked/">Crunchyroll Top 50</a></td>
+            <td></td>
+            <td>
+              <a href="data/CrunchyRoll+Top+50+Animes+(Brazil+Region).tsv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 6</td>
+            <td>March 23</td>
+            <td>Build a Treemap</td>
+            <td><a href="https://www.oscars.org/oscars/ceremonies/2026">98th Academy Awards</a></td>
+            <td></td>
+            <td>
+              <a href="data/Oscars_2026_Winners.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 7</td>
+            <td>April 13</td>
+            <td>Make the Insight Clear</td>
+            <td><a href="https://www.electricchoice.com/datacenters/">U.S. Data Centers</a></td>
+            <td></td>
+            <td>
+              <a href="data/U.S.+Data+Center+Power+Consumption.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 8</td>
+            <td>April 27</td>
+            <td>Visualize Rank</td>
+            <td>San Diego Breweries</td>
+            <td>2026 Tableau Conference Edition</td>
+            <td>
+              <a href="data/San+Diego+Brewery+Ratings+(TC26+Edition).csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 9</td>
+            <td>May 11</td>
+            <td>Build a Scatterplot</td>
+            <td><a href="https://www.untourism.int/tourism-data/un-tourism-tourism-dashboard">World's Top Vacation Destinations</a></td>
+            <td></td>
+            <td>
+              <a href="data/top20_vacation_destinations.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 10</td>
+            <td>May 25</td>
+            <td>Build a Heatmap</td>
+            <td><a href="https://ouvert.canada.ca/data/dataset/7d187ff6-19f9-4f57-9de3-bd38ab760643">Canadian Sea Turtle Records</a></td>
+            <td></td>
+            <td>
+              <a href="data/Sea+Turtle+Sightings+in+Newfoundland+and+Labrador,+Canada.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 11</td>
+            <td>June 8</td>
+            <td>Build a Timeline</td>
+            <td><a href="https://www.pewresearch.org/religion/fact-sheet/same-sex-marriage-around-the-world/">Pride History</a></td>
+            <td>LGBTQ+ (Data Pride) TUG Collab</td>
+            <td>
+              <a href="data/Same-Sex+Marriage+Around+the+World.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 12</td>
+            <td>June 22</td>
+            <td>Build a Map</td>
+            <td><a href="https://en.wikipedia.org/wiki/2026_FIFA_World_Cup">2026 FIFA World Cup</a></td>
+            <td></td>
+            <td>
+              <a href="data/world_cup_2026_map_data.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 13</td>
+            <td>July 6</td>
+            <td>Play with Parameters</td>
+            <td><a href="https://www.kaggle.com/datasets/okancan/spiderman-movies-imdb-reviews">Spider-Man Movies IMDB Reviews</a></td>
+            <td>#GameNightViz Collab</td>
+            <td>
+              <a href="data/imdb-spider-man-reviews.xlsx" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 14</td>
+            <td>July 20</td>
+            <td>Choose Your Own Chart</td>
+            <td><a href="https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/statistics/team-statistics">2026 World Cup Attacking Stats</a></td>
+            <td></td>
+            <td>
+              <a href="data/Final+2026+World+Cup+Attacking+Stats.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 15</td>
+            <td>August 3</td>
+            <td>Build Small Multiples</td>
+            <td><a href="https://en.wikipedia.org/wiki/Largest_airlines_in_the_world">COVID Airline Recovery</a></td>
+            <td></td>
+            <td>
+              <a href="data/Airlines_COVID_Recovery.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 16</td>
+            <td>August 17</td>
+            <td>Build a Mobile View</td>
+            <td><a href="https://open.toronto.ca/dataset/dinesafe/">Dinesafe - Toronto Public Health</a></td>
+            <td></td>
+            <td>
+              <a href="data/Dinesafe.zip" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 17</td>
+            <td>August 31</td>
+            <td>Highlight the Top N</td>
+            <td><a href="https://charts.spotify.com/charts/view/regional-global-weekly/latest">Dolly Parton Tribute - Spotify</a></td>
+            <td></td>
+            <td>
+              <a href="data/regional-global-daily-2026-08-26.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 18</td>
+            <td>September 14</td>
+            <td>Use Annotations</td>
+            <td><a href="https://plants.sc.egov.usda.gov/">U.S. Seasonal Flower Blooms</a></td>
+            <td></td>
+            <td>
+              <a href="data/Blooming+Flowers+Seasonal+Dataset.xlsx" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 19</td>
+            <td>September 28</td>
+            <td>Use Dynamic Zone Visibility</td>
+            <td><a href="https://www.kaggle.com/datasets/thedevastator/comprehensive-literary-greats-dataset">Comprehensive Literary Greats</a></td>
+            <td></td>
+            <td>
+              <a href="data/Gothic+Books+-+Comprehensive+Literary+Greats.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 20</td>
+            <td>October 12</td>
+            <td>Visualize a Distribution</td>
+            <td><a href="https://www.pro-football-reference.com/coaches/">NFL Head Coaches History</a></td>
+            <td></td>
+            <td>
+              <a href="data/NFL+Head+Coaches+History+.xlsx" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 21</td>
+            <td>October 26</td>
+            <td>Use an Action</td>
+            <td><a href="https://www.nbcsports.com/soccer/live/ballon-dor-2026-live-updates-nominees-stream-start-time-awards">Ballon d'Or Winners</a></td>
+            <td></td>
+            <td>
+              <a href="data/Ballon_dOr_Podiums_1956_2026.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 22</td>
+            <td>November 9</td>
+            <td>Build a Gantt Chart</td>
+            <td><a href="https://bestchristmasmarkets.co.uk/dates/">2026 UK Christmas Market Dates</a></td>
+            <td></td>
+            <td>
+              <a href="data/uk-christmas-markets-2026.csv" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 23</td>
+            <td>November 30</td>
+            <td>Use Size</td>
+            <td><a href="https://www.bain.com/insights/2026-holiday-shopping-outlook-infographic/">Bain &amp; Company - 2026 Holiday Shopping Outlook</a></td>
+            <td></td>
+            <td>
+              <a href="data/Holiday+Shopping.xlsx" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td>Week 24</td>
+            <td>December 14</td>
+            <td>Choose Your Own Chart</td>
+            <td><a href="https://www.espn.com/f1/standings">ESPN - 2026 Formula 1 Standings</a></td>
+            <td></td>
+            <td>
+              <a href="data/F1_2026_Driver_Points_By_Weekend.xlsx" title="Download Dataset" style="text-decoration: none; display: inline-flex; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

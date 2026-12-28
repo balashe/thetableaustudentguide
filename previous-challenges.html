@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Previous Challenges | Back 2 Viz Basics</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #222;
+      background: #fff;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    nav {
+      margin-bottom: 40px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #222;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .b2vb-switch { display: none !important; }
+    .b2vb-label {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+      border: 1px solid #ccc;
+      background: #fff;
+      color: #333;
+      font-family: inherit;
+      transition: all 0.1s ease;
+    }
+    .b2vb-table-bucket { display: none; overflow-x: auto; }
+    #y2026:checked ~ div #lbl2026,
+    #y2025:checked ~ div #lbl2025,
+    #y2024:checked ~ div #lbl2024,
+    #y2023:checked ~ div #lbl2023,
+    #y2022:checked ~ div #lbl2022 {
+      background: #333;
+      color: #fff;
+      font-weight: bold;
+    }
+    #y2026:checked ~ #bucket-2026,
+    #y2025:checked ~ #bucket-2025,
+    #y2024:checked ~ #bucket-2024,
+    #y2023:checked ~ #bucket-2023,
+    #y2022:checked ~ #bucket-2022 {
+      display: block;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: inherit;
+      margin-bottom: 40px;
+    }
+    thead tr { border-bottom: 2px solid #ccc; }
+    tbody tr { border-bottom: 1px solid #eee; }
+    th, td { padding: 12px 24px; text-align: left; }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="vizbasics.html">Back 2 Viz Basics</a>
+      <a href="previous-challenges.html">Previous Challenges</a>
+    </nav>
+
+    <h1>Back 2 Viz Basics Archive</h1>
+
+    <input type="radio" id="y2026" name="b2vb-years" class="b2vb-switch" checked>
+    <input type="radio" id="y2025" name="b2vb-years" class="b2vb-switch">
+    <input type="radio" id="y2024" name="b2vb-years" class="b2vb-switch">
+    <input type="radio" id="y2023" name="b2vb-years" class="b2vb-switch">
+    <input type="radio" id="y2022" name="b2vb-years" class="b2vb-switch">
+
+    <div style="text-align: center; margin-bottom: 30px;">
+      <label for="y2026" id="lbl2026" class="b2vb-label">2026</label>
+      <label for="y2025" id="lbl2025" class="b2vb-label">2025</label>
+      <label for="y2024" id="lbl2024" class="b2vb-label">2024</label>
+      <label for="y2023" id="lbl2023" class="b2vb-label">2023</label>
+      <label for="y2022" id="lbl2022" class="b2vb-label">2022</label>
+    </div>
+
+    <div id="bucket-2026" class="b2vb-table-bucket">
+      <h3>2026 Challenges</h3>
+      <table>
+        <thead>
+          <tr><th>Week Number</th><th>Release Date</th><th>Topic</th><th>Data</th><th>Collaboration / Recognition</th><th>Dataset</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Week 1</td><td>January 12</td><td>Build a Bar Chart</td><td><a href="https://www.weforum.org/publications/youth-pulse-2026/">WEF Youth Insights Report</a></td><td></td><td><a href="data/WEF+Youth+Insight+Report.csv" title="Download Dataset" style="text-decoration:none;display:inline-flex;align-items:center;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></a></td></tr>
+          <tr><td>Week 12</td><td>June 22</td><td>Build a Map</td><td><a href="https://en.wikipedia.org/wiki/2026_FIFA_World_Cup">2026 FIFA World Cup</a></td><td></td><td><a href="data/world_cup_2026_map_data.csv" title="Download Dataset" style="text-decoration:none;display:inline-flex;align-items:center;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="bucket-2025" class="b2vb-table-bucket">
+      <h3>2025 Challenges</h3>
+      <table>
+        <thead>
+          <tr><th>Week Number</th><th>Release Date</th><th>Topic</th><th>Data</th><th>Collaboration / Recognition</th><th>Dataset</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Week 1</td><td>January 13</td><td>Build a Bar Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 2</td><td>January 27</td><td>Build a Multiple Line Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 3</td><td>February 10</td><td>Build a Text Table</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 4</td><td>February 24</td><td>Visualizing Change Over Time</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 5</td><td>March 10</td><td>Build a Scatter Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 6</td><td>March 24</td><td>Improve a Visualization</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 7</td><td>April 7</td><td>Build a Treemap</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 8</td><td>April 21</td><td>Build a Histogram</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 9</td><td>May 5</td><td>Viz in Tooltip</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 10</td><td>May 19</td><td>Percent of Total</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 11</td><td>June 2</td><td>Build a Gantt Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 12</td><td>June 16</td><td>Visualize Rank Over Time</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 13</td><td>June 30</td><td>Use an Annotation</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 14</td><td>July 14</td><td>Build a Box Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 15</td><td>July 28</td><td>Use a Parameter</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 16</td><td>August 11</td><td>Build a Likert Scale Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 17</td><td>August 25</td><td>Design Some KPIs</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 18</td><td>September 8</td><td>Design a Wireframe</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 19</td><td>September 22</td><td>Build a Unit Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 20</td><td>October 6</td><td>Build a Heat Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 21</td><td>October 20</td><td>Use a Date Calculation</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 22</td><td>November 3</td><td>Design for Accessibility</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 23</td><td>November 17</td><td>Build a Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 24</td><td>December 1</td><td>Build a Slope Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 25</td><td>December 15</td><td>Use an Image URL</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="bucket-2024" class="b2vb-table-bucket">
+      <h3>2024 Challenges</h3>
+      <table>
+        <thead>
+          <tr><th>Week Number</th><th>Release Date</th><th>Topic</th><th>Data</th><th>Collaboration / Recognition</th><th>Dataset</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Week 1</td><td>January 8</td><td>Build a Line Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 2</td><td>January 22</td><td>Build a Scatter Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 3</td><td>February 5</td><td>Build a Text Table</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 4</td><td>February 19</td><td>Build a Bar Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 5</td><td>March 4</td><td>Play with Size</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 6</td><td>March 18</td><td>Design Insightful BANs</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 7</td><td>April 1</td><td>Build a Symbol Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 8</td><td>April 15</td><td>Create a Percent of Total Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 9</td><td>April 29</td><td>Design to a Template (B2VB LIVE)</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 10</td><td>May 13</td><td>Build a Heat Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 11</td><td>May 27</td><td>Use Color Purposefully</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 12</td><td>June 10</td><td>Use Annotations Effectively</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 13</td><td>June 24</td><td>Build a Box &amp; Whisker Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 14</td><td>July 15</td><td>Build a Unit Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 15</td><td>July 29</td><td>Design a Landing Page</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 16</td><td>August 12</td><td>Build a Sankey Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 17</td><td>August 26</td><td>Build a Scatter Plot II</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 18</td><td>September 9</td><td>Build a Bump Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 19</td><td>September 23</td><td>Show Top N</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 20</td><td>October 7</td><td>Iron Viz Break</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 21</td><td>October 28</td><td>Visualize a Distribution</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 22</td><td>November 11</td><td>Use Multiple Data Sources</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 23</td><td>November 25</td><td>Think Like an Analyst</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 24</td><td>December 9</td><td>Use Filters to Focus Your Story</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="bucket-2023" class="b2vb-table-bucket">
+      <h3>2023 Challenges</h3>
+      <table>
+        <thead>
+          <tr><th>Week Number</th><th>Release Date</th><th>Topic</th><th>Data</th><th>Collaboration / Recognition</th><th>Dataset</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Week 1</td><td>January 8</td><td>Build an Area Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 2</td><td>January 22</td><td>Build a Multiple Line Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 3</td><td>February 5</td><td>Build a Symbol Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 4</td><td>February 19</td><td>Build a Box and Whisker Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 5</td><td>March 5</td><td>Visualize Data in a Timeline</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 6</td><td>March 19</td><td>Use Brand Colors</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 7</td><td>April 2</td><td>Create a Ranked Table</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 8</td><td>April 23</td><td>Use Show/Hide</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 9</td><td>May 7</td><td>Back 2 Viz Basics LIVE</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 10</td><td>May 21</td><td>Build a Table</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 11</td><td>June 4</td><td>Build a Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 12</td><td>June 18</td><td>Design KPIs</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 13</td><td>July 2</td><td>Catch-up Week</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 14</td><td>July 16</td><td>Write a Clear Title</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 15</td><td>July 30</td><td>Dynamic Formatting</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 16</td><td>August 15</td><td>Percent Change</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 17</td><td>August 27</td><td>Design a Wireframe</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 18</td><td>September 10</td><td>Build a Dot Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 19</td><td>September 24</td><td>Your Chart Choice</td><td></td><td></td><td></td></tr>
+          <tr><td>Skip Week</td><td>October 8</td><td>Iron Viz</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 20</td><td>October 29</td><td>Build a Map II</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 21</td><td>November 12</td><td>Build a Scatter Plot</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="bucket-2022" class="b2vb-table-bucket">
+      <h3>2022 Challenges</h3>
+      <table>
+        <thead>
+          <tr><th>Week Number</th><th>Release Date</th><th>Topic</th><th>Data</th><th>Collaboration / Recognition</th><th>Dataset</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Teaser</td><td>November 28</td><td>Build Your Best Bar Chart</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 1</td><td>January 2</td><td>Build a Scatter Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 2</td><td>January 16</td><td>Dates &amp; Line Charts</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 3</td><td>January 30</td><td>Build Your Best Text Table</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 4</td><td>February 13</td><td>Design Some KPIs</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 5</td><td>February 27</td><td>Use Color Purposefully</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 6</td><td>March 13</td><td>Dealing with Outliers</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 7</td><td>March 27</td><td>Design a Wireframe</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 8</td><td>April 10</td><td>Build a Heat Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 9</td><td>April 24</td><td>Build a Dot Plot</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 10</td><td>May 8</td><td>Part-to-Whole Charts</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 11</td><td>May 22</td><td>Using Sets for Top N</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 12</td><td>June 5</td><td>Vizzing Diverging Values</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 13</td><td>June 19</td><td>Create a Symbol Map</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 14</td><td>July 3</td><td>Catch-up Week</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 15</td><td>July 17</td><td>Build a Histogram</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 16</td><td>July 31</td><td>Build a Treemap</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 17</td><td>August 14</td><td>Use Annotations Effectively</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 18</td><td>August 28</td><td>Use a Parameter</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 19</td><td>September 11</td><td>Use an Action</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 20</td><td>September 25</td><td>Change Over Time</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 21</td><td>October 9</td><td>Source Your Own Data</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 22</td><td>October 23</td><td>Expand/Update a Viz</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 23</td><td>November 6</td><td>Design a Mobile View</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 24</td><td>November 20</td><td>Build a Bar Chart II or Scatter Plot II</td><td></td><td></td><td></td></tr>
+          <tr><td>Week 25</td><td>December 4</td><td>Use an Image</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
