@@ -65,6 +65,7 @@
   color: var(--b2vb-teal);
 }
 
+#y2027:checked ~ div #lbl2027,
 #y2026:checked ~ div #lbl2026,
 #y2025:checked ~ div #lbl2025,
 #y2024:checked ~ div #lbl2024,
