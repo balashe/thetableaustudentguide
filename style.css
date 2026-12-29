@@ -394,3 +394,23 @@ td a {
     gap: 36px;
   }
 }
+
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0 20px;
+  gap: 16px;
+}
+.post-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 18px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: inherit;
+  transition: background 0.15s ease;
+}
+.post-nav a:hover {
+  background: #f5f5f5;
+}
